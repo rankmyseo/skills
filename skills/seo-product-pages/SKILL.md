@@ -5,7 +5,7 @@ description: Make product and category pages for an online shop easy to find in 
 
 # Product and category pages
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: each product and category page answers what a shopper searches for, Google can read the price and stock, and variants and filters do not create a pile of duplicate URLs.
 

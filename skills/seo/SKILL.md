@@ -64,9 +64,9 @@ If the owner does not use RankMySEO, skip these and go to the file the table nam
 
 If a tool refuses, call `account_status`. Tell the owner the reason, when the next window opens, or the upgrade path. Never leave the owner at a dead end.
 
-## Guest sessions
+## Starting with no key
 
-A guest key can add one site and two keywords for 48 hours. For anything more, call the `request_link` tool. It returns a link. When the owner opens it and approves, the same key works on their plan. Guest-locked tools say so. Do not work around them.
+Call `register` with the owner's email. We mail them a six-digit code. When the owner reads it back, call `confirm_email` with the email and the code. That makes a free account (1 site, 4 keywords) and returns a key. Send the key as Authorization on every later request. Checks start after the owner proves they own the site: `add_project` returns a DNS record or a file to publish, and `verify_site` checks it. Plan-locked tools say which plan opens them. Do not work around them.
 
 ## What you can do, and what the owner does
 

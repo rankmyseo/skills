@@ -5,7 +5,7 @@ description: Baseline audit for a website that is already live. Builds a page in
 
 # Existing site baseline
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: by the end, the owner knows every public page on the site, what each one does for search, and what to do with it. Nothing changes until the owner approves the decisions.
 

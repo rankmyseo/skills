@@ -5,7 +5,7 @@ description: Turn the owner's lead definition into GA4 key events, so the site c
 
 # Conversion tracking
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: each action the owner cares about is one GA4 event, marked as a key event, and the owner can see which pages lead to it.
 

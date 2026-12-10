@@ -5,7 +5,7 @@ description: Make a site readable by AI crawlers and usable by browser agents an
 
 # SEO agent readiness
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: AI crawlers read the pages the owner wants them to read, and a browser agent or a screen reader can find and use every control.
 

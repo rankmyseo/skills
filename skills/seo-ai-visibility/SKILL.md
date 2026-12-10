@@ -5,7 +5,7 @@ description: Check whether AI answers (ChatGPT, Gemini, Google's AI features) na
 
 # SEO AI visibility
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the owner knows how often AI answers name the site and cite its pages, which pages those answers rely on, and which few changes are worth making.
 

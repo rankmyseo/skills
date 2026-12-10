@@ -5,7 +5,7 @@ description: A sprint of up to ten changes on pages that are close to earning mo
 
 # SEO quick wins
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the owner gets a short list of changes that can move clicks within weeks, a sprint that fits the time they have, and a before-and-after check once it ends.
 

@@ -5,7 +5,7 @@ description: Standard formats for the change log and the owner report. The chang
 
 # Reporting
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: every change to a live site is recorded, and the owner gets a short, consistent report each week or month.
 

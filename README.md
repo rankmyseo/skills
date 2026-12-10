@@ -182,7 +182,7 @@ The agent stops and waits for the owner at these points:
 
 ## What the skills need
 
-- **RankMySEO MCP**, over `POST /mcp` with a bearer key. A guest key works for one site and two keywords for 48 hours. For the owner's plan, call `request_link` and have the owner open the link.
+- **RankMySEO MCP**, over `POST /mcp` with a bearer key. With no key, call `register` with the owner's email and `confirm_email` with the six-digit code we mail them. That makes a free account (1 site, 4 keywords). Checks start after the owner proves the site with `verify_site`.
 - **Search Console and GA4**, read either directly or through RankMySEO (`search_console` and `analytics_pages`). RankMySEO is recommended, not required. The owner connects whichever source they use.
 - **The agent does the SEO work itself.** RankMySEO does not build or publish pages. The agent plans, writes, and edits pages and SEO settings in the files or builder it can reach, then checks the results. RankMySEO supplies rank tracking and history.
 
@@ -221,7 +221,7 @@ assets/                  README artwork
 docs/                    the claim-by-claim review behind the rules
 ```
 
-Each `SKILL.md` has `name` and `description` in its frontmatter, then the instructions. Agents pick skills by the description, so each one names its own trigger and stays out of the others' way. Each sub-skill starts by sending the agent to `seo`, which holds the shared rules for account writes, guest keys, and reading results. Read the file in full before acting on it.
+Each `SKILL.md` has `name` and `description` in its frontmatter, then the instructions. Agents pick skills by the description, so each one names its own trigger and stays out of the others' way. Each sub-skill starts by sending the agent to `seo`, which holds the shared rules for account writes, sign-up, and reading results. Read the file in full before acting on it.
 
 ## Evidence
 

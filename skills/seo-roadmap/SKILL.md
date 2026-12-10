@@ -5,7 +5,7 @@ description: Turn everything known about a site into a 90-day SEO plan the owner
 
 # 90-day roadmap
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the owner has one page that says what will be done in the next 90 days, why, in what order, and how they will know it worked.
 

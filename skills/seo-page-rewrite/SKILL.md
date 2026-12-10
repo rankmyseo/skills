@@ -5,7 +5,7 @@ description: Write or rewrite a page's title, description, headings, and body fo
 
 # SEO page rewrite
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the page answers the search it targets, in words a reader would use, with no claim the owner cannot back up.
 

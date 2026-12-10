@@ -5,7 +5,7 @@ description: Write a content brief for one new page before it is drafted, and co
 
 # Page brief
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the writer knows what the page must do, what it must say, and which facts are still missing, before a single sentence is drafted.
 

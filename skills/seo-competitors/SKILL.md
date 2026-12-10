@@ -5,7 +5,7 @@ description: Find who the site actually competes with in search, benchmark again
 
 # Competitors and gaps
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the owner knows the three to five sites they compete with in search, where those sites are ahead, and which gaps are worth closing first.
 

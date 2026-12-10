@@ -5,7 +5,7 @@ description: Find why a site's clicks, visits, or ranks fell. Confirms the drop,
 
 # SEO traffic drop
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the owner knows what fell, where, and the most likely cause, with the evidence for it.
 

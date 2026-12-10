@@ -5,7 +5,7 @@ description: The first-weeks checklist after a website goes live. Confirms Googl
 
 # SEO go-live check
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: in the first week, confirm the basics work. In the first month, confirm the numbers are arriving.
 

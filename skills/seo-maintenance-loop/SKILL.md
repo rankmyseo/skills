@@ -5,7 +5,7 @@ description: The recurring review for a live website, weekly or monthly. Reads t
 
 # SEO maintenance loop
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: each round gives the owner three actions. Each one has a reason, a page, and a way to tell whether it worked.
 

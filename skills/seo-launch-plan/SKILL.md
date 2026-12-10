@@ -5,7 +5,7 @@ description: Plan a new website's search strategy before it is built, for an own
 
 # SEO launch plan
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: by the end, the owner has a business brief, a keyword set that fits their business, a topical page map, and a visual site structure they can read. Each page has one job and one main keyword. Keywords the owner chose are tracked only after their yes.
 

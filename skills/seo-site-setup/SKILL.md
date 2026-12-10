@@ -5,7 +5,7 @@ description: Technical and on-page setup for a website that is being built or fi
 
 # SEO site setup
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: search engines and AI tools can read every public page, every page says what it is, the markup validates, and the owner can measure it from day one.
 

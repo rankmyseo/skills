@@ -5,7 +5,7 @@ description: Hand off a finished batch of new or changed pages for indexing. Run
 
 # SEO indexing handoff
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: every new public page is submitted once, in the right places, with the owner knowing exactly what was done. Status is then checked on set dates, not resubmitted in a loop.
 

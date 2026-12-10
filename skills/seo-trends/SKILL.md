@@ -5,7 +5,7 @@ description: Find which searches are rising or falling for the site and its mark
 
 # Search demand and trends
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the owner knows which topics are gaining or losing searches, which ones peak at a season, and which trends are worth a page.
 

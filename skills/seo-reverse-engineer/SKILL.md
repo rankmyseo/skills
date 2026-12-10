@@ -5,7 +5,7 @@ description: Take apart how one rival site wins its search traffic. Finds the pa
 
 # SEO reverse engineer
 
-Read `seo` first if you have not read it in this session. Its rules for account writes, guest keys, and reading results apply here.
+Read `seo` first if you have not read it in this session. Its rules for account writes, sign-up, and reading results apply here.
 
 Goal: the owner sees what one rival's search traffic is made of, and gets three to five moves sized for their own site.
 
